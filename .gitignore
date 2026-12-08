@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# backup versi lama (tidak ikut di-push)
+_old-version/
